@@ -61,30 +61,51 @@ section > ul {
 		opacity: 1;
 	}
 }
-
-@keyframes slideImage {
-	0% {
-		transform: translateY(-10%);
-	}
-	100% {
-		transform: translateY(-50%);
-	}
-}
-
-#sys-img-cont {
-	height:50vh;
-	overflow: hidden;
-	view-timeline-name: --sys-img-cont;
-  view-timeline-axis: block;
-}
 section {
 	animation: slideIn;
 	animation-timeline: view();
 	animation-range: 0% 50%;
 }
+
+@keyframes slideImageSYS {
+	0% { transform: translateY(0%); }
+	100% { transform: translateY(-40%); }
+}
+@keyframes slideImageHKPC {
+	0% { transform: translateY(0%); }
+	100% { transform: translateY(-30%); }
+}
+
+#sys-img-cont {
+	@media not (prefers-reduced-motion) {
+		height:50vh;
+		overflow: hidden;
+		view-timeline-name: --sys-img-cont;
+		view-timeline-axis: block;
+	}
+}
+#hkpc-img-cont {
+	@media not (prefers-reduced-motion) {
+		height:40vh;
+		overflow: hidden;
+		view-timeline-name: --hkpc-img-cont;
+		view-timeline-axis: block;
+	}
+}
+
 #sys-img {
-		animation: slideImage;
+	@media not (prefers-reduced-motion) {
+		animation: slideImageSYS;
 		animation-timeline: --sys-img-cont;
+	}
+}
+#hkpc-img {
+	@media not (prefers-reduced-motion) {
+		max-width: 130% !important;
+		margin-left: -15%;
+		animation: slideImageHKPC;
+		animation-timeline: --hkpc-img-cont;
+	}
 }
 
 .tooltip {
