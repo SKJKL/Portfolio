@@ -69,11 +69,11 @@ section {
 
 @keyframes slideImageSYS {
 	0% { transform: translateY(0%); }
-	100% { transform: translateY(-40%); }
+	100% { transform: translateY(calc(50vh - 100%)); }
 }
 @keyframes slideImageHKPC {
 	0% { transform: translateY(0%); }
-	100% { transform: translateY(-30%); }
+	100% { transform: translateY(calc(40vh - 100%)); }
 }
 
 #sys-img-cont {
