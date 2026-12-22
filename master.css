@@ -108,16 +108,6 @@ section {
 	}
 }
 
-#ps-img-cont {
-	height: 25vh;
-	/* max-width: 130% !important; */
-	overflow: hidden;
-}
-#ps-img {
-	/* max-width: 130% !important; */
-	margin-top: -3%;
-}
-
 .tooltip {
   border-bottom: 2px dotted;
 	cursor: pointer;
