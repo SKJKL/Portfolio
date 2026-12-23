@@ -69,16 +69,16 @@ section {
 
 @keyframes slideImageSYS {
 	0% { transform: translateY(0%); }
-	100% { transform: translateY(calc(50vh - 100%)); }
+	100% { transform: translateY(calc(50svh - 100%)); }
 }
 @keyframes slideImageHKPC {
 	0% { transform: translateY(0%); }
-	100% { transform: translateY(calc(40vh - 100%)); }
+	100% { transform: translateY(calc(40svh - 100%)); }
 }
 
 #sys-img-cont {
 	@media not (prefers-reduced-motion) {
-		height:50vh;
+		height:50svh;
 		overflow: hidden;
 		view-timeline-name: --sys-img-cont;
 		view-timeline-axis: block;
@@ -86,7 +86,7 @@ section {
 }
 #hkpc-img-cont {
 	@media not (prefers-reduced-motion) {
-		height:40vh;
+		height:40svh;
 		overflow: hidden;
 		view-timeline-name: --hkpc-img-cont;
 		view-timeline-axis: block;
