@@ -150,7 +150,12 @@ main,
   margin: 0 auto;
 }
 
-
+#ps-img {
+  filter: drop-shadow(1px 1px 1px white)
+          drop-shadow(-1px 1px 1px white)
+          drop-shadow(1px -1px 1px white)
+          drop-shadow(-1px -1px 1px white);
+}
 
 #image-cont {
   background-color: #426119;
