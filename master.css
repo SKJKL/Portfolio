@@ -52,14 +52,8 @@ section > ul {
 }
 
 @keyframes slideIn {
-	0% {
-		transform: translateY(10%);
-		opacity: 0;
-	}
-	100% {
-		transform: translateY(0%);
-		opacity: 1;
-	}
+	0% { transform: translateY(10%); opacity: 0; }
+	100% { transform: translateY(0%); opacity: 1; }
 }
 section {
 	animation: slideIn;
@@ -69,11 +63,23 @@ section {
 
 @keyframes slideImageSYS {
 	0% { transform: translateY(0%); }
-	100% { transform: translateY(calc(50svh - 100%)); }
+	100% { transform: translateY(calc(50svh - 75%)); }
+}
+@media (min-aspect-ratio: 16/9) {
+  @keyframes slideImageSYS {
+    0% { transform: translateY(-35%); }
+    100% { transform: translateY(calc(50svh - 65%)); }
+  }
 }
 @keyframes slideImageHKPC {
-	0% { transform: translateY(0%); }
-	100% { transform: translateY(calc(40svh - 100%)); }
+    0% { transform: translateY(-10%); }
+    100% { transform: translateY(calc(40svh - 80%)); }
+  }
+@media (min-aspect-ratio: 16/9) {
+  @keyframes slideImageHKPC {
+    0% { transform: translateY(-20%); }
+    100% { transform: translateY(calc(40svh - 60%)); }
+  }
 }
 
 #sys-img-cont {
